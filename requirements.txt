@@ -1,0 +1,16 @@
+# Email Auto-Reply System Dependencies
+# No external dependencies required - uses Python standard library only
+# 
+# The following modules are used (all part of Python standard library):
+# - imaplib (IMAP email reading)
+# - smtplib (SMTP email sending)
+# - email (email parsing and creation)
+# - json (configuration file handling)
+# - logging (system logging)
+# - time (delays and timing)
+# - datetime (timestamp handling)
+# - os (file system operations)
+
+# If you want to add additional features, you might consider:
+# requests>=2.28.0  # for webhook notifications
+# schedule>=1.2.0   # for more advanced scheduling
