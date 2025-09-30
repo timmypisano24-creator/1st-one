@@ -1,0 +1,3 @@
+# Python Standard Library modules are used
+# No external dependencies required
+# The script uses: imaplib, smtplib, email, time, json, os, datetime
